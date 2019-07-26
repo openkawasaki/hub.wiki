@@ -1,1 +1,2 @@
-Welcome to the hub wiki!
+オープン川崎 Wiki
+----
