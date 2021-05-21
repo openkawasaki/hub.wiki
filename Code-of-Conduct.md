@@ -29,8 +29,9 @@ Code of Conduct（行動規範）
 
 参考
 ----
-* [ CIVIC TECH FORUM 2021 code of conduct](https://docs.google.com/document/d/1XGz9ZvA9iJFrOC3WaXyQCGIErRF4YfCnhYuzXqo7pFg/edit#)
+* [CIVIC TECH FORUM 2021 code of conduct](https://docs.google.com/document/d/1XGz9ZvA9iJFrOC3WaXyQCGIErRF4YfCnhYuzXqo7pFg/edit#)
 * [FOSS4G Hokkaidoの行動規範](https://foss4g.hokkaido.jp/code-of-conduct/)
+  - [OSGeo財団の行動規範](https://www.osgeo.org/code_of_conduct/)
 * [さいきょうのCode of Conductを求めて](http://atsushieno.hatenablog.com/entry/2020/01/09/234625)
 
 " この行動規範は、コミュニティイベント参加者のコミュニティイベントに関連する行為についてのみ適用されます（被害者や視聴者がコミュニティ参加者に限定されることはありません）。
