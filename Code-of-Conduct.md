@@ -29,6 +29,7 @@ Code of Conduct（行動規範）
 
 参考
 ----
+* [Code for Japan code of conduct](https://github.com/codeforjapan/codeofconduct)
 * [CIVIC TECH FORUM 2021 code of conduct](https://docs.google.com/document/d/1XGz9ZvA9iJFrOC3WaXyQCGIErRF4YfCnhYuzXqo7pFg/edit#)
 * [FOSS4G Hokkaidoの行動規範](https://foss4g.hokkaido.jp/code-of-conduct/)
   - [OSGeo財団の行動規範](https://www.osgeo.org/code_of_conduct/)
